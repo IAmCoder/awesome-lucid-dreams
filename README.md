@@ -142,6 +142,7 @@ Reality checks are tests that are performed to check if you are dreaming.
 - [TLR](https://github.com/rmallela26/TLR) - Open-source iOS/watchOS app for targeted lucidity reactivation, with Apple Watch sleep staging to time cues to REM sleep.
 - [YASA](https://github.com/raphaelvallat/yasa) - Python package for sleep analysis, including automatic sleep staging of polysomnography recordings.
 - [ezscore](https://github.com/coonwg1/ezscore) - Artifact-aware sleep stage classifiers for forehead EEG headbands such as the ZMax.
+- [Dream Atlas](https://github.com/edhemKod/dream-atlas-app) - Desktop dream journal that places each dream on a map of recurring dream locations, with map modes for lucidity, mood and themes, and an optional Claude extension for logging dreams by chat.
 
 ## Mindfulness Exercises
 
