@@ -200,6 +200,7 @@ Reality checks are tests that are performed to check if you are dreaming.
 - [Dare to Lucid Dream](https://store.steampowered.com/app/3055530/) - A story game about Sonny, who meets someone inside his lucid dreams.
 - [Yume Nikki](https://store.steampowered.com/app/650700/Yume_Nikki/) - Free exploration game set in the strange, dark world inside a girl's dreams.
 - [Superliminal](https://store.steampowered.com/app/1049410/Superliminal/) - First-person puzzle game about escaping a surreal dream world by bending perspective.
+- [Lucid Dream Hero](https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero) - Free offline action RPG for Android about a man who is always asleep, grows strong by fighting nightmares in his dreams and brings that power into waking life.
 
 ## Movies
 
