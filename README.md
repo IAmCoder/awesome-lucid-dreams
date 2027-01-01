@@ -143,6 +143,7 @@ Reality checks are tests that are performed to check if you are dreaming.
 - [YASA](https://github.com/raphaelvallat/yasa) - Python package for sleep analysis, including automatic sleep staging of polysomnography recordings.
 - [ezscore](https://github.com/coonwg1/ezscore) - Artifact-aware sleep stage classifiers for forehead EEG headbands such as the ZMax.
 - [Dream Atlas](https://github.com/edhemKod/dream-atlas-app) - Desktop dream journal that places each dream on a map of recurring dream locations, with map modes for lucidity, mood and themes, and an optional Claude extension for logging dreams by chat.
+- [Outbound](https://github.com/ai-2070/outbound-gateway-tapes) - Android app with guided binaural beats sessions, a tone generator for each ear, delayed starts for use during sleep, and a journal for dreams and recurring symbols.
 
 ## Mindfulness Exercises
 
