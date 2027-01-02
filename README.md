@@ -128,7 +128,7 @@ Reality checks are tests that are performed to check if you are dreaming.
 
 ### Web
 
-- [NightAtlas](https://nightatlas.net) - Dream journal with voice and text entries, an AI companion that asks about dreams, and written analysis of moments of lucidity.
+- [NightAtlas](https://nightatlas.net) - Dream journal with voice and text entries, an AI companion and paid analysis of moments of lucidity; account required, with a limited free plan.
 
 ## Lucid Dreaming Devices
 
