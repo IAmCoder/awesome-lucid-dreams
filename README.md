@@ -127,6 +127,10 @@ Reality checks are tests that are performed to check if you are dreaming.
 - [Lucidity](https://apps.apple.com/us/app/lucidity-lucid-dreaming/id1121048340) - Privacy-minded dream journal with tags, moods, journaling prompts and beginner guides to lucid dreaming.
 - [TritonSleep](https://apps.apple.com/us/app/tritonsleep-relax-sleep/id6790134035) - Private on-device dream journal, reality-check reminders and guided MILD, WBTB, SSILD, WILD and FILD sessions with evidence ratings; no account.
 
+### Web
+
+- [NightAtlas](https://nightatlas.net) - Dream journal with voice and text entries, an AI companion and paid analysis of moments of lucidity; account required, with a limited free plan.
+
 ## Lucid Dreaming Devices
 
 - [INSPEC](https://inspec.me) - A night-vision smart camera that detects eye movements during REM sleep and triggers audio and visual alerts to promote lucidity.
